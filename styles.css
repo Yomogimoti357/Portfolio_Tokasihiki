@@ -1,0 +1,70 @@
+@charset "UTF-8";
+@font-face{font-family:Capriola;src:url("assets/capriola.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+
+/* Dimensions and typography follow the reference's Materialize-based layout. */
+:root{--theme:#79c6b6;--theme-dark:#009688;color-scheme:light;font-size:15px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#424242;background:#fff url("assets/bg_patt.png") repeat fixed;font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN",Arial,Meiryo,sans-serif;font-weight:400;line-height:1.5}
+button{font:inherit}
+a{color:#039be5;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid #424242;outline-offset:4px}
+ul{list-style:none;padding:0}
+.container{width:70%;max-width:1280px;margin:0 auto}
+h1,h2,.hero-subtitle,.navigation-links a,.color-button{font-family:Capriola,"ヒラギノ角ゴ ProN W3","Hiragino Kaku Gothic ProN",Meiryo,sans-serif;font-weight:400}
+h1,h2{line-height:1.1}
+h1{font-size:4.2rem;margin:2.8rem 0 1.68rem}
+h2{font-size:3.56rem;margin:2.3733333333rem 0 1.424rem;text-align:center}
+p{line-height:2rem;margin:1em 0 15px}
+.row{margin:0 -.75rem 20px}
+.header{height:64px}
+.navigation{height:64px;line-height:64px;position:fixed;inset:0 0 auto;z-index:10;color:#555;background:rgba(255,255,255,.7)}
+.nav-inner{height:100%;position:relative}
+.brand-logo{position:absolute;top:0;left:0;width:64px;height:64px;display:inline-block}
+.brand-logo img{display:block}
+.navigation-links{float:right;margin:0;display:flex}
+.navigation-links a{display:block;padding:0 15px;color:#555;font-size:1rem;transition:background-color .2s,color .2s}
+.navigation-links a:hover{background:var(--theme);color:#fff}
+.menu-toggle{display:none}
+.top-banner{position:relative;display:flex;align-items:center;height:calc(100vh - 64px);min-height:400px;color:#fff;background:var(--theme);transition:background-color 1s}
+.hero-content{text-align:center;margin-block:auto}
+.hero-content::after{content:"";display:block;height:20px}
+.hero-subtitle{font-size:1.64rem;line-height:1.1;margin:1.0933333333rem 0 .656rem}
+.controller{position:relative;width:300px;height:200px;margin:0 auto;line-height:0}
+.controller-body{display:block;width:300px;height:200px}
+.color-button{position:absolute;display:inline-block;border:0;border-radius:50%;width:40px;height:40px;line-height:40px;padding:0;color:#fff;font-size:1rem;cursor:pointer;box-shadow:2px 2px 2px #888;isolation:isolate}
+.color-button::before{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;z-index:-1;animation:pulse 2s infinite}
+.color-button[aria-pressed=true]{box-shadow:none}
+.red{background:#ed929f;right:75px;bottom:115px}
+.green{background:#79c6b6;right:40px;bottom:95px}
+.blue{background:#90caf9;right:75px;bottom:75px}
+.key{position:absolute;width:24px;height:24px;background:#ccc}
+.key::after{content:"";position:absolute;left:5px;top:8px;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:7px solid white}
+.up{left:70px;bottom:123px}
+.left{left:46px;bottom:99px;transform:rotate(-90deg)}
+.right{left:94px;bottom:99px;transform:rotate(90deg)}
+.down{left:70px;bottom:75px;transform:rotate(180deg)}
+.center{left:70px;bottom:99px}
+.center::after{left:8px;top:8px;width:8px;height:8px;border:0;border-radius:50%;background:#fff}
+.start-button{position:absolute;width:50px;height:24px;background:#ffc35d;bottom:80px;left:125px;border-radius:50%}
+.scroll-down{height:85px;line-height:0}
+.scroll-down a{display:inline-block;width:75px;height:75px;color:white;animation:vertical 1s ease-in-out infinite alternate}
+.section{display:flex;align-items:center;min-height:100vh;width:100%;padding:1rem 0}
+.site-description{padding:0 .75rem;text-align:center;white-space:pre-line}
+#about-me{background:#fafafa}
+.profile-row{display:flex;align-items:flex-start}
+.profile-image-column{width:16.6666666667%;margin-left:16.6666666667%;padding:0 .75rem}
+#profile-image{display:block;background:#fff;margin:1rem 1rem 0 0}
+.profile-copy{width:50%;padding:0 .75rem}
+.profile-copy p{margin-top:1rem}
+.profile-links{margin:1rem 0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@keyframes vertical{from{transform:translateY(0)}to{transform:translateY(10px)}}
+@keyframes pulse{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.8);opacity:0}}
+
+@media(max-width:1200px){:root{font-size:14.5px}}
+@media(max-width:992px){:root{font-size:14px}.container{width:85%}.brand-logo{left:50%;transform:translateX(-50%)}.menu-toggle{display:flex;position:absolute;left:0;top:0;width:48px;height:64px;flex-direction:column;justify-content:center;gap:4px;background:none;border:0;color:var(--theme-dark);cursor:pointer;padding:12px}.menu-toggle span{width:20px;height:2px;background:currentColor}.navigation-links{display:none;position:fixed;left:0;top:64px;bottom:0;width:300px;max-width:85vw;background:#fff;box-shadow:3px 0 10px #0003;float:none;padding-top:12px}.navigation-links.open{display:block}.navigation-links a{padding:0 32px;line-height:48px}.profile-image-column{width:25%;margin-left:8.3333333333%}.profile-copy{width:58.3333333333%}}
+@media(min-width:601px) and (max-width:992px){.profile-image-column{width:16.6666666667%;margin-left:16.6666666667%}.profile-copy{width:50%}}
+@media(max-width:600px){.container{width:90%}.header,.navigation{height:56px;line-height:56px}.brand-logo{height:56px}.brand-logo img{width:56px;height:56px}.menu-toggle{height:56px}.navigation-links{top:56px}.top-banner{height:calc(100vh - 56px)}.profile-row{display:block}.profile-image-column,.profile-copy{width:100%;margin-left:0;padding:0 .75rem}.profile-copy p{margin-top:1rem}.profile-copy{overflow-wrap:anywhere}}
+@media(max-width:414px){h2{font-size:2rem}.scroll-down{display:none}.site-description{text-align:left;white-space:normal}.hero-subtitle{font-size:1.64rem}.hero-content::after{height:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
