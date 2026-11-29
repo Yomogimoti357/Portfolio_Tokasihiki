@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="エンジニアTokashikiのポートフォリオサイトです。">
+  <meta name="theme-color" content="#79c6b6">
+  <title>Tokashiki's Portfolio</title>
+  <link rel="icon" href="assets/reference-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Design study adapted from Hoda's Portfolio, Hodaka Sakamoto.
+       Source and asset attribution: THIRD_PARTY_NOTICES.md -->
+  <header class="header">
+    <nav class="navigation" aria-label="メインナビゲーション">
+      <div class="nav-inner container">
+        <a href="#top" class="brand-logo" aria-label="トップへ"><img src="assets/reference-logo.svg" width="64" height="64" alt=""></a>
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="navigation-links"><span></span><span></span><span></span></button>
+        <ul id="navigation-links" class="navigation-links">
+          <li><a href="#top">トップ</a></li>
+          <li><a href="#about-this-site">このサイトについて</a></li>
+          <li><a href="#about-me">ポートフォリオ</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="top" class="top-banner" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <h1 id="hero-title" data-content="heroTitle">TokaLab!</h1>
+        <p class="hero-subtitle" data-content="heroSubtitle">TOKASHIKI Engineering Laboratory</p>
+        <div class="controller">
+          <img class="controller-body" src="assets/controller.svg" width="300" height="200" alt="">
+          <div class="color-switch" role="group" aria-label="背景色のRGB切り替え">
+            <button id="led-btn-red" class="color-button red" type="button" data-channel="red" aria-label="赤の成分を切り替える" aria-pressed="false">R</button>
+            <button id="led-btn-green" class="color-button green" type="button" data-channel="green" aria-label="緑の成分を切り替える" aria-pressed="true">G</button>
+            <button id="led-btn-blue" class="color-button blue" type="button" data-channel="blue" aria-label="青の成分を切り替える" aria-pressed="false">B</button>
+          </div>
+          <div class="direction-pad" aria-hidden="true"><span class="key up"></span><span class="key left"></span><span class="key right"></span><span class="key down"></span><span class="key center"></span></div>
+          <span class="start-button" aria-hidden="true"></span>
+        </div>
+        <div class="scroll-down"><a href="#about-this-site" aria-label="このサイトについてへスクロール"><svg width="75" height="75" viewBox="0 0 75 75" aria-hidden="true"><circle cx="37.5" cy="37.5" r="34.5" fill="none" stroke="currentColor" stroke-width="3"/><path d="m20 29 17.5 17.5L55 29" fill="none" stroke="currentColor" stroke-width="5"/></svg></a></div>
+      </div>
+      <span id="theme-status" class="sr-only" role="status"></span>
+    </section>
+    <section id="about-this-site" class="section" aria-labelledby="site-title">
+      <div class="container">
+        <h2 id="site-title">About this site</h2>
+        <div class="row"><p class="site-description" data-content="siteDescription">ここはエンジニアTokashikiのポートフォリオサイトです。
+これまでの制作や、学んできた技術を紹介しています。
+このサイトを通して、私のことを知っていただけたら嬉しいです。
+お茶でも飲みながら、どうぞゆっくりご覧ください。</p></div>
+      </div>
+    </section>
+    <section id="about-me" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About me</h2>
+        <div class="row profile-row">
+          <div class="profile-image-column"><img id="profile-image" src="assets/hodacat.png" width="150" height="150" alt="猫のプロフィールイラスト（仮）"></div>
+          <div class="profile-copy"><p data-content="biography">東京都出身のエンジニア。学生時代にプログラミングに触れ、Webの技術に興味を持ちました。HTML・CSSによるページ制作から学び始め、JavaScriptでの機能実装やPythonを使ったツール制作にも取り組んでいます。使いやすいWebサイトやサービスをつくれるよう、日々学習を続けています。</p>
+            <ul class="profile-links">
+              <li>- Blog: <a href="https://example.com" data-link="blog" target="_blank" rel="noopener noreferrer">https://example.com</a></li>
+              <li>- GitHub: <a href="https://github.com" data-link="github" target="_blank" rel="noopener noreferrer">https://github.com</a></li>
+              <li>- Qiita: <a href="https://qiita.com" data-link="qiita" target="_blank" rel="noopener noreferrer">https://qiita.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
