@@ -7,6 +7,9 @@ const root = fileURLToPath(new URL('.', import.meta.url));
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ttf': 'font/ttf' };
 const allowed = new Set(['/index.html', '/styles.css', '/content.js', '/script.js', '/assets/reference-logo.svg', '/assets/controller.svg', '/assets/hodacat.png', '/assets/bg_patt.png', '/assets/capriola.ttf']);
 const port = Number(process.env.PORT || 3000);
+for (const skill of ['c', 'csharp', 'java', 'xaml', 'python', 'javascript', 'unity', 'wpf']) {
+  allowed.add(`/assets/skills/${skill}.svg`);
+}
 createServer(async (request, response) => {
   try {
     const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);

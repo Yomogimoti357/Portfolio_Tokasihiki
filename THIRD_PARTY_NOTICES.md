@@ -24,3 +24,6 @@ Adapted design and reference-derived assets retain the reference's declared CC B
 - Source: https://fonts.google.com/specimen/Capriola
 - Font file: `assets/capriola.ttf`
 - License: SIL Open Font License 1.1, included in `assets/Capriola-OFL.txt`.
+## Skill icons
+
+The C, C#, Java, Python, JavaScript and Unity icons are from [Devicon v2.16.0](https://github.com/devicons/devicon/tree/v2.16.0). Its MIT license is included in `assets/skills/Devicon-LICENSE.txt`. The XAML document and WPF window pictograms were drawn for this page.
