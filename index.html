@@ -23,6 +23,7 @@
           <li><a href="#top">トップ</a></li>
           <li><a href="#about-this-site">このサイトについて</a></li>
           <li><a href="#about-me">ポートフォリオ</a></li>
+          <li><a href="#works">Works</a></li>
         </ul>
       </div>
     </nav>
@@ -67,6 +68,40 @@
               <li>- Qiita: <a href="https://qiita.com" data-link="qiita" target="_blank" rel="noopener noreferrer">https://qiita.com</a></li>
             </ul>
           </div>
+        </div>
+      </div>
+    </section>
+    <section id="works" class="section works-section" aria-labelledby="works-title">
+      <div class="container">
+        <h2 id="works-title">Works</h2>
+        <p class="works-description" data-content="worksDescription">これまでに手がけた制作物をご紹介します。</p>
+        <div class="works-carousel" role="region" aria-roledescription="カルーセル" aria-label="制作物" data-carousel>
+          <div class="works-stage">
+            <button class="slide-arrow slide-prev" type="button" aria-label="前の制作物" aria-controls="works-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+            <div class="works-viewport">
+              <div class="works-track" id="works-track">
+                <article class="work-slide" role="group" aria-roledescription="スライド" aria-label="1 / 3">
+                  <div class="work-image"><span>Coming soon</span></div>
+                </article>
+                <article class="work-slide" role="group" aria-roledescription="スライド" aria-label="2 / 3" aria-hidden="true">
+                  <div class="work-image"><span>Coming soon</span></div>
+                </article>
+                <article class="work-slide" role="group" aria-roledescription="スライド" aria-label="3 / 3" aria-hidden="true">
+                  <div class="work-image"><span>Coming soon</span></div>
+                </article>
+              </div>
+            </div>
+            <button class="slide-arrow slide-next" type="button" aria-label="次の制作物" aria-controls="works-track"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+          <div class="works-controls">
+            <div class="slide-dots" role="group" aria-label="表示する制作物">
+              <button type="button" data-slide="0" aria-label="1件目を表示" aria-current="true"></button>
+              <button type="button" data-slide="1" aria-label="2件目を表示"></button>
+              <button type="button" data-slide="2" aria-label="3件目を表示"></button>
+            </div>
+            <button class="slide-playback" type="button" aria-label="自動スライドを停止" aria-pressed="false"><span class="playback-icon" aria-hidden="true"></span></button>
+          </div>
+          <span class="sr-only" id="works-status" role="status"></span>
         </div>
       </div>
     </section>
